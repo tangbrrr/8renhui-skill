@@ -68,6 +68,7 @@ require_file "$ROOT/.cursor/rules/barenhui.mdc"
 require_file "$ROOT/.opencode/agents/barenhui.md"
 require_file "$ROOT/AGENTS.md"
 require_file "$ROOT/plugin/barenhui/.codex-plugin/plugin.json"
+require_file "$ROOT/scripts/validate-open-source.py"
 
 if rg "TODO|TBD|\\[TODO" "$ROOT" \
   -g '!.git/**' \
@@ -87,5 +88,7 @@ if ! rg "skills/barenhui/SKILL.md" "$ROOT/.opencode/agents/barenhui.md" "$ROOT/A
   echo "OpenCode/AGENTS adapters must reference skills/barenhui/SKILL.md" >&2
   exit 1
 fi
+
+python3 "$ROOT/scripts/validate-open-source.py"
 
 echo "Distribution validation passed."

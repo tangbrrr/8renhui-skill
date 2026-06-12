@@ -1,6 +1,6 @@
 ---
 name: barenhui
-description: 当用户要求“八人会”、“barenhui”，或希望对小说、剧本、散文、提案、产品文案、创意简报、草稿等文本进行文学圆桌式批评时使用。本技能会召集八位固定但轻设定的中文讨论者，以温暖、锋利、有分歧且有文学质感的方式围读文本，并提炼出具体修改建议；除非用户明确要求，不要整篇改写。
+description: Use when the user asks for 八人会, barenhui, 文学圆桌批评, 文本围读, manuscript feedback, creative brief critique, product copy critique, or concrete revision suggestions for Chinese writing.
 ---
 
 # 八人会

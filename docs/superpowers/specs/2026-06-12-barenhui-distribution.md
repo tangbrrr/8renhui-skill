@@ -8,14 +8,17 @@
 
 ## 当前状态
 
-仓库当前包含一个可被 Codex 发现的仓库级 skill：
+仓库当前已经包含一个以 `skills/barenhui` 为 canonical source 的跨工具分发结构：
 
-- `.agents/skills/barenhui/SKILL.md`
-- `.agents/skills/barenhui/references/members.md`
-- `.agents/skills/barenhui/references/output-protocol.md`
-- `.agents/skills/barenhui/agents/openai.yaml`
+- `skills/barenhui/`：权威 skill、成员卡、输出协议和 Codex UI 元数据。
+- `.agents/skills/barenhui/`：Codex 仓库级 skill，由同步脚本生成。
+- `.claude/skills/barenhui/`：Claude Code 项目级 skill，由同步脚本生成。
+- `.cursor/rules/barenhui.mdc`：Cursor 项目 rule，指向 canonical source。
+- `.opencode/agents/barenhui.md` 和 `AGENTS.md`：OpenCode 与通用 agent 入口。
+- `plugin/barenhui/`：Codex plugin package，包含 `.codex-plugin/plugin.json` 和同步后的 skill 内容。
+- `tests/behavior/`：行为压力用例，用来审查材料不足、不要编造、改写边界、剧透和高风险文本等关键边界。
 
-这已经可以作为 Codex 的 repo-scoped skill 使用，但还没有被打包成 Codex plugin，也没有为 Claude Code、Cursor 或 OpenCode 提供一等适配。
+维护者只应手动修改 `skills/barenhui`，再运行 `scripts/sync-adapters.sh` 同步精确副本。提交前运行 `scripts/validate.sh`，它会检查结构、漂移、开源元数据和行为压力用例。
 
 ## 用户
 
@@ -187,12 +190,12 @@ README 应包含：
 scripts/validate.sh
 ```
 
-## 待确认问题
+## 已作决定
 
-1. 适配层应使用复制文件、符号链接，还是生成文件？
-2. 第一版是否要包含本地 Codex marketplace 文件，还是只提供 plugin package？
-3. 为了向后兼容，是否保留 `.agents/skills/barenhui` 作为现有入口，同时将 canonical content 移到 `skills/barenhui` 并从它生成 `.agents`？
-4. 是否需要加入八人会输出样例，用于回归测试？
+1. 适配层使用复制文件，不使用符号链接，保证 GitHub、zip 下载和跨工具复制时行为稳定。
+2. 第一版提供 Codex plugin package，但不内置公共 marketplace 文件。
+3. 保留 `.agents/skills/barenhui` 作为仓库级 Codex 入口，同时将 `skills/barenhui` 作为唯一 canonical source。
+4. 加入 `tests/behavior/` 行为压力用例，用于回归审查；README 提供短输出样例。
 
 ## 建议
 

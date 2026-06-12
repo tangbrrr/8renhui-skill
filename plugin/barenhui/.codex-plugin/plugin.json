@@ -3,8 +3,21 @@
   "version": "0.1.0",
   "description": "八位固定成员围读文本，给出温柔但锋利的修改建议",
   "author": {
-    "name": "tangbrrr"
+    "name": "tangbrrr",
+    "url": "https://github.com/tangbrrr"
   },
+  "homepage": "https://github.com/tangbrrr/8renhui-skill",
+  "repository": "https://github.com/tangbrrr/8renhui-skill",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "critique",
+    "chinese",
+    "manuscript-feedback",
+    "creative-writing",
+    "copywriting",
+    "skills"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "八人会",
@@ -12,7 +25,16 @@
     "longDescription": "八人会召集八位固定但轻设定的中文讨论者，对小说、剧本、散文、提案、产品文案、创意简报或草稿进行圆桌式批评，并提炼具体修改建议。",
     "developerName": "tangbrrr",
     "category": "Productivity",
-    "capabilities": [],
-    "defaultPrompt": "使用 $barenhui 让八人会围读这段文本，并给出温柔但锋利的评论和修改建议。"
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "使用 $barenhui 让八人会围读这段文本，并给出温柔但锋利的评论和修改建议。",
+      "$barenhui 请围读这段小说开头，并指出最该改的三处。",
+      "$barenhui 请用编辑室模式评价这段产品文案。"
+    ],
+    "websiteURL": "https://github.com/tangbrrr/8renhui-skill",
+    "brandColor": "#8B5CF6"
   }
 }
