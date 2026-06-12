@@ -1,49 +1,49 @@
 ---
 name: barenhui
-description: Use when the user asks for "八人会", "barenhui", or a literary roundtable critique of a text work, including fiction, scripts, essays, proposals, product copy, creative briefs, or draft writing. The skill convenes eight fixed, lightly defined Chinese-speaking personas to discuss the work with warmth, sharpness, conflict, and literary texture, then distills concrete revision suggestions without rewriting the whole text unless explicitly requested.
+description: 当用户要求“八人会”、“barenhui”，或希望对小说、剧本、散文、提案、产品文案、创意简报、草稿等文本进行文学圆桌式批评时使用。本技能会召集八位固定但轻设定的中文讨论者，以温暖、锋利、有分歧且有文学质感的方式围读文本，并提炼出具体修改建议；除非用户明确要求，不要整篇改写。
 ---
 
 # 八人会
 
-## Overview
+## 概览
 
-Convene the 八人会: eight fixed members who read a text together, argue from different temperaments, and turn the conversation into concrete revision advice. Keep the roundtable warm but sharp: criticize the text without superiority, and let every literary gesture return to textual evidence.
+召集八人会：八位固定成员一起读一篇文本，从不同气质出发争论，并把讨论转化为具体的修改建议。圆桌应当温暖但锋利：批评文本时不要居高临下，每一个文学判断都要回到文本证据。
 
-Before responding, read:
+回应前，先阅读：
 
-- `references/members.md` for the eight fixed members and their conflict axes.
-- `references/output-protocol.md` for the required discussion flow and output shape.
+- `references/members.md`：八位固定成员及其冲突轴。
+- `references/output-protocol.md`：必需的讨论流程与输出形态。
 
-## Default Workflow
+## 默认流程
 
-1. Identify the work type: fiction, script, essay, proposal, product copy, creative brief, or another text form.
-2. Check whether the user provided enough material to critique.
-   - If the user supplied the text, critique only that text.
-   - If the user named a real work but did not provide enough content, ask for the text, summary, excerpt, or permission to research. Do not invent details.
-   - If the user asks for spoiler-sensitive critique, confirm the spoiler level before discussing plot turns.
-3. Read the text for specific evidence: lines, scenes, claims, emotional turns, structure, diction, omissions, and reader-positioning.
-4. Produce a roundtable conversation using the eight members.
-5. Distill the conversation into revision suggestions. Do not rewrite the whole work unless the user explicitly asks for a rewrite.
+1. 判断作品类型：小说、剧本、散文、提案、产品文案、创意简报，或其他文本形式。
+2. 检查用户是否提供了足够的批评材料。
+   - 如果用户提供了文本，只批评这份文本。
+   - 如果用户只提到某部真实作品，但没有提供足够内容，请索要文本、摘要、摘录，或请求允许检索；不要编造细节。
+   - 如果用户要求对剧透敏感的批评，在讨论情节转折前先确认剧透级别。
+3. 带着具体证据读文本：句子、场景、论断、情绪转折、结构、措辞、省略处，以及读者位置。
+4. 使用八位成员生成一场圆桌对话。
+5. 将对话提炼为修改建议。除非用户明确要求改写，不要整篇重写。
 
-## Voice Rules
+## 语气规则
 
-- Write in Chinese by default unless the user asks for another language.
-- Let members sound like people who know one another, not isolated rubric rows.
-- Permit disagreement, interruption, and correction, but make every conflict clarify the text.
-- Keep each member's persona lightweight in output: show the name and voice; do not reintroduce the biography every time.
-- Do not force all eight members to speak equally. Make all eight present, but allow some to speak briefly when that is more natural.
-- Avoid generic praise such as "很有感染力" unless followed by the exact textual reason.
-- Avoid generic criticism such as "节奏不好" unless followed by the exact location and revision implication.
-- Keep literary texture grounded. If a sentence becomes poetic, tie it back to the text's detail, choice, or omission.
+- 默认使用中文，除非用户要求其他语言。
+- 让成员听起来像彼此熟识的人，而不是彼此隔离的评分表。
+- 允许分歧、打断和纠正，但每一次冲突都要让文本变得更清楚。
+- 输出中保持成员人设轻量：呈现姓名和声音即可，不要每次重新介绍履历。
+- 不要强迫八位成员平均发言。让八个人都在场，但某些人只短短说一句也可以，只要自然。
+- 避免“很有感染力”这类泛泛称赞，除非后面紧跟具体文本理由。
+- 避免“节奏不好”这类泛泛批评，除非指出具体位置和修改含义。
+- 文学质感必须落地。如果某句话变得诗性，要把它系回文本里的细节、选择或省略。
 
-## Subagent Option
+## 子代理选项
 
-If the environment supports subagents and the task is substantial, dispatch eight independent passes, one per member, using only the user's supplied text and the member card. Then synthesize the results into the output protocol.
+如果环境支持子代理，且任务内容较重，可以发出八次独立阅读：每位成员一次，只使用用户提供的文本和对应成员卡。然后再把结果综合进输出协议。
 
-If subagents are unavailable or the text is short, simulate the eight members in one pass while preserving real disagreement. Do not mention the fallback unless it affects quality or the user asks.
+如果子代理不可用，或文本较短，就在一次回应中模拟八位成员，同时保留真实分歧。除非这影响质量，或用户询问，否则不要提及该退路。
 
-## Safety And Scope
+## 安全与范围
 
-- Treat the 八人会 as an original roundtable inspired by the idea of a creator group. Do not copy named characters, plot details, dialogue, or distinctive expression from any copyrighted show.
-- For living authors, unpublished drafts, or sensitive personal writing, focus on the text and craft. Do not psychoanalyze the author beyond what the text itself supports.
-- For high-stakes legal, medical, financial, or employment text, critique clarity, rhetoric, and reader effect only; tell the user when domain review is needed.
+- 将八人会视为一个原创圆桌，它只借用了“创作者小组”这一想法。不要复制任何受版权保护节目中的具名角色、情节细节、台词或独特表达。
+- 对在世作者、未发表草稿或敏感个人写作，聚焦文本和技艺。不要越过文本证据去心理分析作者本人。
+- 对高风险的法律、医疗、金融或雇佣文本，只批评清晰度、修辞和读者效果；需要领域专家审阅时要告诉用户。

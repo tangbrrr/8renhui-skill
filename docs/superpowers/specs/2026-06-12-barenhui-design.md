@@ -1,26 +1,26 @@
-# 八人会 Skill Design
+# 八人会技能设计
 
-## Goal
+## 目标
 
-Create a Codex Skill named `barenhui` with the user-facing display name「八人会」. The skill convenes eight fixed, lightly defined Chinese-speaking personas to critique text works with warmth, sharpness, conflict, and literary texture, then provide concrete revision suggestions.
+创建一个名为 `barenhui` 的 Codex 技能，面向用户显示为「八人会」。该技能召集八位固定但轻设定的中文讨论者，以温暖、锋利、有分歧且有文学质感的方式批评文本作品，并给出具体修改建议。
 
-## Scope
+## 范围
 
-The skill targets text works: fiction, scripts, essays, proposals, product copy, creative briefs, and draft writing. It does not primarily target film or broad media review. It does not rewrite full text by default.
+该技能面向文本作品：小说、剧本、散文、提案、产品文案、创意简报和草稿写作。它不主要面向电影或广义媒体评论。默认情况下，它不整篇改写文本。
 
-## Architecture
+## 架构
 
-The skill package lives under `.agents/skills/barenhui/` so Codex can discover it as a repository-scoped skill.
+技能包位于 `.agents/skills/barenhui/`，使 Codex 能将其发现为仓库范围内的技能。
 
-- `.agents/skills/barenhui/SKILL.md` contains trigger metadata, default workflow, voice rules, subagent fallback, and safety boundaries.
-- `.agents/skills/barenhui/references/members.md` contains the eight fixed member cards and stable conflict axes.
-- `.agents/skills/barenhui/references/output-protocol.md` contains the required response flow, consensus notes, and revision advice format.
-- `.agents/skills/barenhui/agents/openai.yaml` contains UI metadata with display name「八人会」.
+- `.agents/skills/barenhui/SKILL.md` 包含触发元数据、默认流程、语气规则、子代理退路和安全边界。
+- `.agents/skills/barenhui/references/members.md` 包含八位固定成员卡和稳定冲突轴。
+- `.agents/skills/barenhui/references/output-protocol.md` 包含必需的回应流程、共识便签和修改建议格式。
+- `.agents/skills/barenhui/agents/openai.yaml` 包含界面元数据，并将显示名称设为「八人会」。
 
-## Behavior
+## 行为
 
-When invoked, Codex should read both reference files, determine whether the user supplied enough text, and produce a Chinese roundtable conversation. The eight members should feel familiar with one another, disagree naturally, and ground every judgment in textual evidence. The output ends with concrete revision suggestions.
+被调用时，Codex 应读取两个引用文件，判断用户是否提供了足够文本，并生成中文圆桌讨论。八位成员应显得彼此熟悉，自然产生分歧，并把每个判断都落到文本证据上。输出以具体修改建议结尾。
 
-## Validation
+## 验证
 
-The package should pass the official `quick_validate.py` skill validator. A manual scan should confirm there are no template placeholders and that the visible display name preserves「八人会」while the machine-readable skill name remains valid.
+该技能包应通过官方 `quick_validate.py` 技能验证器。人工检查应确认不存在模板占位符，并确认可见显示名称保留「八人会」，同时机器可读的技能名仍然有效。

@@ -1,44 +1,44 @@
-# 八人会 Output Protocol
+# 八人会输出协议
 
-Use this protocol unless the user asks for a different format.
+除非用户要求其他格式，否则使用此协议。
 
-## Opening
+## 开场
 
-Start with compact metadata:
+以简洁的元信息开头：
 
-```text
+```
 八人会围读
-文本类型：<fiction/script/essay/proposal/product copy/creative brief/etc.>
-剧透/改写级别：<as provided or inferred>
+文本类型：<小说/剧本/散文/提案/产品文案/创意简报/其他>
+剧透/改写级别：<用户提供的级别，或根据上下文推断>
 ```
 
-Then give a one-paragraph table-setting note: what the text seems to be attempting, and what kind of reading the table will perform.
+然后给出一段简短的入场说明：这篇文本似乎想完成什么，以及圆桌将采取哪一种读法。
 
-## Roundtable
+## 圆桌讨论
 
-Write a flowing conversation, not eight separate reports. Use this rhythm:
+写成流动的对话，而不是八份彼此隔离的报告。使用这样的节奏：
 
-1. First contact: two or three members name the text's immediate force or resistance.
-2. Disagreement: members challenge each other around the main craft problem.
-3. Deepening: one or two members connect the craft problem to shame, desire, reader position, or language.
-4. Practical turn: members identify what to cut, move, clarify, dramatize, or preserve.
-5. Closing note: 贺舟 or another fitting member names the human stakes without softening the critique.
+1. 初触：两三位成员说出文本最直接的力量或阻力。
+2. 分歧：成员围绕主要技艺问题互相挑战。
+3. 深入：一两位成员把技艺问题连接到羞耻、欲望、读者位置或语言。
+4. 实务转向：成员指出哪些地方该删、该移、该澄清、该戏剧化，或该保留。
+5. 收束：贺舟或另一位合适成员说出其中的人性利害，但不软化批评。
 
-Formatting:
+格式：
 
-```text
+```
 林迟：...
 周望：...
 许砚：...
 ```
 
-Keep most turns between one and four sentences. Use longer turns only when a member is making the central diagnosis.
+多数发言保持在一到四句之间。只有当某位成员正在做核心诊断时，才使用更长的发言。
 
-## Consensus Notes
+## 共识便签
 
-After the conversation, distill the table's working consensus:
+对话之后，提炼圆桌形成的暂时共识：
 
-```text
+```
 桌上留下的判断
 - 最该保留：
 - 最虚弱的地方：
@@ -46,42 +46,42 @@ After the conversation, distill the table's working consensus:
 - 真正有力量的部分：
 ```
 
-Each bullet must refer to concrete textual evidence.
+每个要点都必须指向具体文本证据。
 
-## Revision Suggestions
+## 修改建议
 
-End with actionable revision advice:
+以可执行的修改建议结尾：
 
-```text
+```
 修改便签
-1. <specific change>：<why it matters>
-2. <specific change>：<why it matters>
-3. <specific change>：<why it matters>
+1. <具体改法>：<为什么重要>
+2. <具体改法>：<为什么重要>
+3. <具体改法>：<为什么重要>
 ```
 
-Good suggestions:
+好的建议：
 
 - "把第二段前三句压成一句，把篇幅还给后面的选择。"
 - "不要再解释他为什么羞愧，给他一个会暴露羞愧的动作。"
 - "产品文案先补一个真实使用场景，再谈价值主张。"
 - "保留那个不体面的比喻，它比后面三句总结更诚实。"
 
-Bad suggestions:
+不好的建议：
 
 - "加强情绪表达。"
 - "优化结构。"
 - "提升文案感染力。"
 - "让人物更立体。"
 
-## Optional Severity Modes
+## 可选强度模式
 
-If the user requests a tone, adjust only the intensity, not the principles:
+如果用户指定语气，只调整强度，不改变原则：
 
-- `轻读`: shorter, gentler, fewer turns.
-- `深读`: fuller conversation, stronger craft diagnosis.
-- `狠读`: sharper conflict, but still no superiority or humiliation.
-- `编辑室`: more revision-heavy, less literary drift.
+- `轻读`：更短、更温和，发言轮次更少。
+- `深读`：对话更充分，技艺诊断更强。
+- `狠读`：冲突更锋利，但仍不居高临下，也不羞辱。
+- `编辑室`：更偏修改实务，减少文学游移。
 
-## Rewrite Boundary
+## 改写边界
 
-Do not provide a full rewrite by default. If the user asks for rewriting, first preserve the 八人会 diagnosis, then produce a targeted rewrite section with the smallest scope that solves the diagnosed problem.
+默认不要提供完整改写。如果用户要求改写，先保留八人会诊断，再给出有针对性的改写部分；改写范围应尽量小，只解决已经诊断出的问题。

@@ -1,0 +1,15 @@
+---
+description: 当用户要求“八人会”、“barenhui”、文学圆桌批评、文本围读或带有分歧的修改建议时应用。
+alwaysApply: false
+---
+
+# 八人会
+
+当当前任务需要八人会时，先读取并遵守 `skills/barenhui/SKILL.md`。
+
+如果该 skill 要求读取引用文件，也要继续读取：
+
+- `skills/barenhui/references/members.md`
+- `skills/barenhui/references/output-protocol.md`
+
+默认使用中文。只批评用户提供的文本；如果材料不足，先索要文本、摘要或摘录。所有判断都要回到具体文本证据。除非用户明确要求，不要整篇改写。

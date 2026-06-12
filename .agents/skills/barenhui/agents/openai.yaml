@@ -1,7 +1,7 @@
 interface:
   display_name: "八人会"
   short_description: "八位固定成员围读文本，给出温柔但锋利的修改建议"
-  default_prompt: "Use $barenhui to have 八人会围读这段文本，并给出温柔但锋利的评论和修改建议。"
+  default_prompt: "使用 $barenhui 让八人会围读这段文本，并给出温柔但锋利的评论和修改建议。"
 
 policy:
   allow_implicit_invocation: true
